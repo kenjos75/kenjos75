@@ -81,7 +81,7 @@ Published under my studio, **[Tsukushi Labs](https://tsukushilabs.com)**.
 
 | Game | Description | Status |
 | :-- | :-- | :-- |
-| **Sprout Valley** | Cozy pixel art farm-life adventure. Grow crops, raise animals, do quests for the villagers, dress up your farmer, and make friends with the village dogs and cats. Plays offline, no ads. | [Play Store](https://play.google.com/store/apps/details?id=com.kenetashigame.sproutvalley) |
+| **Tsukushi Valley** | Cozy pixel art farm-life adventure. Grow crops, raise animals, do quests for the villagers, dress up your farmer, and make friends with the village dogs and cats. Plays offline, no ads. | [Play Store](https://play.google.com/store/apps/details?id=com.kenetashigame.sproutvalley) |
 | **Viking Valley** | 3D Viking farm and adventure game. Build a homestead in Golden Village, then sail to Asgard to forge gear and fight through the halls of Gladsheim with skills like Whirlwind, Thor's Thunder and Battle Cry. Hatch a baby dragon, feed him until he's grown, and ride him anywhere, even across the open sea. | [Play Store](https://play.google.com/store/apps/details?id=com.viking.valley) |
 | **Davao Tycoon** | 3D property-trading board game set in Davao City. Buy landmarks like Mt. Apo and Lon Wa Temple, collect rent, build them up and bankrupt your rivals, with optional Davao twists like Kadayawan Festival and typhoons. Pass-and-play, computer players, Wi-Fi, or online rooms for 2 to 6 players. No ads, no in-app purchases. | [Play Store](https://play.google.com/store/apps/details?id=com.dabawtycoon.game) |
 | **Adventure of White Prince** | 2.5D pixel art sword adventure. Slash and dash through ten levels of the High Forest, with day, night and rain, a flowing river with flying fish, and a special Dash Slash attack. | In review on Google Play |
@@ -91,7 +91,7 @@ Published under my studio, **[Tsukushi Labs](https://tsukushilabs.com)**.
 
 ## Experience Highlights
 
-- **Founder** | [Tsukushi Labs](https://tsukushilabs.com) *(2026 – Present)*: Founded a startup that builds pixel art games for Google Play. Shipped Sprout Valley, Viking Valley and Davao Tycoon, with two more games in review.
+- **Founder** | [Tsukushi Labs](https://tsukushilabs.com) *(2026 – Present)*: Founded a startup that builds pixel art games for Google Play. Shipped Tsukushi Valley, Viking Valley and Davao Tycoon, with two more games in review.
 - **Full Stack Web Developer** | Appaloosa Tech *(2025 – 2026)*: Full-stack apps and SaaS with Next.js, React, Express, PostgreSQL; OAuth and API integrations; AI-powered workflows; CI/CD with GitHub Actions.
 - **Full Stack Web Developer (Part-time)** | Billntrade, Caveman Training *(2025)*: SaaS backend with Django, Celery, and Redis; custom WordPress plugins and Gutenberg blocks with React.
 - **Full Stack Developer** | Freelance, Upwork *(2024 – 2025)*: Designed and deployed a containerized AI video-generation platform on AWS EKS.
@@ -118,3 +118,4 @@ Published under my studio, **[Tsukushi Labs](https://tsukushilabs.com)**.
 ## Let's Connect
 
 I'm open to **full-stack, front-end, and mobile opportunities**, including remote and freelance work. Feel free to reach out through any of the links above or email me at **[kenjos75@gmail.com](mailto:kenjos75@gmail.com)** or **[kenneth@tsukushilabs.com](mailto:kenneth@tsukushilabs.com)**.
+
